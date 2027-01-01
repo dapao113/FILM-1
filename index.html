@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FILMÉ</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav>
+  <a class="logo" href="#/"><strong>FILMÉ</strong></a>
+  <form id="cari" role="search">
+    <input type="search" id="q" placeholder="Cari film" aria-label="Cari film">
+    <button type="submit">Cari</button>
+  </form>
+  <div id="akun"></div>
+</nav>
+<main id="app"></main>
+
+<!-- Urutan penting: class dasar harus dimuat lebih dulu -->
+<script src="js/film.js"></script>
+<script src="js/akun.js"></script>
+<script src="js/store.js"></script>
+<script src="js/halaman.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
